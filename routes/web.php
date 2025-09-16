@@ -21,8 +21,8 @@ Route::put('/student/update/{student}', [StudentController::class, 'update'])->n
 Route::delete('/student/delete/{student}', [StudentController::class, 'destroy'])->name('student.destroy');
 
 
-Route::get('/student/view', function () {
-    return view('student.view');
-});
+// Route::get('/student/view', function () {
+//     return view('student.view');
+// });
 
 Route::get('/student', [StudentController::class, 'ind'])->name('student.index');
